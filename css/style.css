@@ -19,7 +19,7 @@
   width: 180px;
 }
 
-.bigbox {
+.bigboxs {
   height: 92vh;
   width: 90%;
   /* background-color:rgb(253, 81, 81); */
@@ -144,7 +144,6 @@
 .smallboximg {
   height: 90%;
   width: 100%;
-  /* background-color:rgb(238, 151, 151); */
   overflow: hidden;
 }
 .bg-img {
@@ -164,7 +163,7 @@
 
 .bottomtxt span {
   display: inline-block;
-  border-left: 1px solid #504f4f;
+  border-left: 1px solid #666666;
   border-right: 1px solid #504f4f;
   padding: 0 10px;
   margin: 0 14px;
