@@ -1,0 +1,171 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.box {
+  height: 50px;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 30px;
+}
+
+.logo {
+  height: 40%;
+  width: 180px;
+}
+
+.bigbox {
+  height: 92vh;
+  width: 90%;
+  /* background-color:rgb(253, 81, 81); */
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  justify-self: center;
+  padding-top: 20px;
+}
+
+.smallbox1 {
+  height: 90%;
+  width: 37%;
+  /* background-color:#f1d1d1; */
+}
+
+.logintext {
+  color: #000000;
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 30px;
+}
+
+.cool {
+  color: #e81155;
+}
+
+.ads {
+  font-size: 17px;
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+
+.link {
+  text-decoration: none;
+  font-weight: 600;
+  color: rgb(86, 86, 224);
+}
+
+.inputbox {
+  height: 80px;
+  width: 100%;
+  margin: 20px 0 10px;
+  padding: 2px;
+}
+
+.input-label {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.inp {
+  display: flex;
+  align-items: center;
+  background-color: #f2f2f2;
+  padding-right: 7px;
+}
+
+.fa-eye-low-vision {
+  font-size: 12px;
+}
+
+.input {
+  height: 40px;
+  width: 100%;
+  border: none;
+  background-color: #f2f2f2;
+  padding-left: 10px;
+  border-radius: 3px;
+  font-size: 17px;
+  outline: none;
+}
+
+.inp:hover {
+  border: 2px solid #e81155;
+}
+
+.loginbtn {
+  width: 100%;
+  height: 40px;
+  background-color: #e81155;
+  color: white;
+  font-size: 17px;
+  font-weight: 600;
+  border: none;
+  border-radius: 4px;
+}
+
+.line {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  color: gray;
+  margin: 10px 0;
+  font-size: 13px;
+}
+
+.line span {
+  display: inline-block;
+  width: 47%;
+  height: 1px;
+  background-color: gray;
+}
+
+.tiklogin {
+  background-color: rgb(12, 12, 12);
+  margin-bottom: 20px;
+}
+
+.probs {
+  text-decoration: none;
+}
+
+.smallbox2 {
+  height: 100%;
+  width: 50%;
+}
+
+.smallboximg {
+  height: 90%;
+  width: 100%;
+  /* background-color:rgb(238, 151, 151); */
+  overflow: hidden;
+}
+.bg-img {
+  height: 100%;
+  width: 100%;
+  object-fit: contain;
+  scale: 1.4;
+}
+
+.bottomtxt {
+  margin-top: 20px;
+  color: #504f4f;
+  font-size: small;
+  text-align: center;
+  word-spacing: 4px;
+}
+
+.bottomtxt span {
+  display: inline-block;
+  border-left: 1px solid #504f4f;
+  border-right: 1px solid #504f4f;
+  padding: 0 10px;
+  margin: 0 14px;
+}
